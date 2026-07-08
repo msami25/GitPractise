@@ -1,2 +1,2 @@
 Console.WriteLine("Application Started");
-Console.WriteLine("Hello Git Practice");
+Console.WriteLine("Welcome to Git Practice");
